@@ -1,0 +1,43 @@
+body {
+    background-color: #111;
+    color: #eee;
+    font-family: Helvetica, Arial, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+a {
+    color: #6aff00;
+}
+
+a:hover {
+    color: #f2ff00;
+}
+
+h3 { 
+    margin-top: 40px;
+}
+iframe { 
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    height: auto;
+}
