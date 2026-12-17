@@ -12,6 +12,9 @@ h1 {
     font-size: 48px;
     letter-spacing: 2px;
 }
+h2 {
+    margin-top: 0;
+}
 
 a {
     color: #6aff00;
@@ -53,4 +56,20 @@ nav a {
     text-decoration: none;
     text-transform: uppercase;
     letter-spacing: 2px;
+}
+header {
+    min-height: 1--vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.tagline {
+    font-size: 20px;
+    color: #aaa;
+}
+
+section, footer {
+    padding: 80px 0;
+    border-top: 1px solid #333;
+
 }
